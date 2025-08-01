@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    background-color: black;
+    color: yellow;
+    box-shadow: 2px 2px 15px 5px black;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5vh 0vh;
+}
+.input{
+    display: flex;
+    gap: 10px;
+}
+.input-details{
+    display: flex;
+    gap: 1vw;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.act button{
+    margin-left: 5px;
+}
+input{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 2px;
+}
